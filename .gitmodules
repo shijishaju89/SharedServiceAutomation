@@ -1,0 +1,4 @@
+[submodule "MtfTypescript"]
+	path = MtfTypescript
+	url = https://github.com/MRI-Software/test-instructions-MTF-typescript
+	branch = main
